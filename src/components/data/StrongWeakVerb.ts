@@ -400,6 +400,12 @@ export const verb1 = [
       participle: "shrunk",
     },
     {
+      base: "spin",
+      bengali: "ঘুর্ণায়িত হওয়া",
+      past: "spun",
+      participle: "spun",
+    },
+    {
       base: "stride",
       bengali: "হাটা",
       past: "strode",

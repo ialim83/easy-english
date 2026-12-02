@@ -1,5 +1,5 @@
 import { Worker, Viewer } from "@react-pdf-viewer/core";
-import "@react-pdf-viewer/core/lib/styles/index.css";
+// import "@react-pdf-viewer/core/lib/styles/index.css";
 // Import the worker from the installed `pdfjs-dist` package
 import "pdfjs-dist/build/pdf.worker.entry";
 

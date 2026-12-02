@@ -6,11 +6,11 @@ function Ssc() {
       <h1 className="py-24 text-center w-full text-4xl font-bold ">SSC</h1>
       <div className="mb-10">
         <ul className="flex items-center justify-center flex-wrap gap-3 px-2 md:px-20">
-          <Link to={"/article"}>
+          {/* <Link to={"/article"}>
             <li className="bg-rose-500 px-3 py-2 rounded-sm text-white transition hover:bg-black dark:border dark:border-slate-400">
               Article
             </li>
-          </Link>
+          </Link> */}
           <Link to={"/tag"}>
             <li className="bg-rose-500 px-3 py-2 rounded-sm text-white hover:bg-black transition dark:border dark:border-slate-400">
               Tag Question
@@ -32,14 +32,19 @@ function Ssc() {
               Right Form of Verbs
             </li>
           </Link>
-          <Link to={"/narration"}>
+          {/* <Link to={"/narration"}>
             <li className="bg-rose-500 px-3 py-2 rounded-sm text-white hover:bg-black transition dark:border dark:border-slate-400">
               Narration
             </li>
-          </Link>
+          </Link> */}
           <Link to={"/transformation"}>
             <li className="bg-rose-500 px-3 py-2 rounded-sm text-white hover:bg-black transition dark:border dark:border-slate-400">
               Transformation
+            </li>
+          </Link>
+          <Link to={"/preposition"}>
+            <li className="bg-rose-500 px-3 py-2 rounded-sm text-white hover:bg-black transition dark:border dark:border-slate-400">
+              preposition
             </li>
           </Link>
 
