@@ -1,12 +1,6 @@
-import "@react-pdf-viewer/core/lib/styles/index.css";
-// import { useRef, useState, useEffect } from "react";
-// import HTMLFlipBook from "react-pageflip";
-// import { Document, Page, pdfjs } from "react-pdf";
 import { pdfjs } from "react-pdf";
-
 // Set up the real worker
 pdfjs.GlobalWorkerOptions.workerSrc = pdfWorker;
-import "@react-pdf-viewer/core/lib/styles/index.css";
 
 import pdfWorker from "pdfjs-dist/build/pdf.worker.min?url";
 import { Viewer, Worker } from "@react-pdf-viewer/core";
@@ -23,7 +17,7 @@ const StoryVocabulary = () => {
   };
 
   return (
-    <div className="w-full h-full mx-auto relative">
+    <div className="w-full lg:w-4/6 h-full mx-auto relative">
       <div className="">
         <div>
           <Worker

@@ -136,7 +136,7 @@ function Article() {
           </div>
 
           {/* page 2 */}
-          <div className="">
+          <div className="bg-[#EFE5D6] book-shadow">
             <h2 className="text-base lg:text-xl font-bold mb-1">Page 2</h2>
             <div className="w-full flex flex-col items-center">
               <div className="">
@@ -668,7 +668,7 @@ function Article() {
                 {/* 5 */}
                 <p className="py-3">
                   <strong>Rule-4. </strong> <br />
-                  শুন্যস্থানের আগে Both, All, on/ Preposition থাকলে শুন্যস্থানে
+                  শুন্যস্থানের আগে/পূর্বে Both, All, on থাকলে শুন্যস্থানে
                   The বসে। যেমনঃ <br />
                   I've read all ____ book. <br />
                   👉 I've read all <strong>the </strong>
@@ -738,9 +738,8 @@ function Article() {
             
             <div className="">
               <div className="">
-                Note: <br />
-                Possessive case: My, his, her, our, their, your, its, Rohim's
-                Note: <br />
+                <span className="font-bold">
+                Note: </span><br />    
                 Possessive case: My, his, her, our, their, your, its, Rohim's/
                 apostrophe S যুক্ত কোন Noun থাকলে। <br />
                 Demonstrative Pronoun: This, these, that, those. <br />
@@ -775,7 +774,7 @@ function Article() {
                 Q. Take __ umbrella. <br />
                 👉 Take <strong>an</strong> umbrella.
               </p>
-              <strong>কিন্তু-</strong> <br />
+               <br />
             </div>
           </div>
 
@@ -783,12 +782,11 @@ function Article() {
           <div className="">
             
             <div className="">
-            <h2 className="">Use of A/An</h2>
               <p className="pt-1">
                 <strong>কিন্তু-</strong> <br />
                 Vowel (a, e, i, o, u) দ্বারা শুরু শব্দের উচ্চারণ যদি ইউ (u) বা
-                ওয়া এর মত হয় তবে সেই শব্দের আগের/ পূর্বের শুন্যস্থানে (An না
-                বসে) A বসে। যেমনঃ <br />
+                ওয়া এর মত হয় তবে সেই শব্দের আগের/ পূর্বের শুন্যস্থানে A বসে(An 
+                বসে না) । যেমনঃ <br />
                 Q. He reads in ____ university. <br />
                 👉 He reads in <strong> a </strong> university.
               </p>
@@ -796,7 +794,7 @@ function Article() {
                 <strong>Rule - 4. </strong> <br />
                 কিন্তু H দ্বারা শুরু শব্দে H এর উচ্চারণ যদি না হয় বরং H এর পরে
                 থাকা Vowel এর উচ্চারণ যদি হয় তবে সেই H দ্বারা শুরু শব্দের
-                আগে/পূর্বের শুন্যস্থানে (A না বসে) An বসে। যেমনঃ <br />
+                আগে/পূর্বের শুন্যস্থানে An বসে(A  বসে না) । যেমনঃ <br />
                 Q. He is _____ honest man. <br />
                 👉 He is <strong>an</strong> honest man.
               </p>

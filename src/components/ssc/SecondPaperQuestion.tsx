@@ -2,11 +2,11 @@ import { Worker, Viewer } from "@react-pdf-viewer/core";
 import "pdfjs-dist/build/pdf.worker.entry";
 
 
-function SeconPaperQuestion() {
+function SecondPaperQuestion() {
   return (
-      <div className="h-full w-full md:w-[85%] mx-auto">
+      <div className="h-full w-full lg:w-[85%] mx-auto">
         <div className="py-20">
-          <h1 className="text-center">SSC Board Question</h1>
+          <h2 className="text-center">SSC Board Question</h2>
         </div>
   
         <div className="py-5">
@@ -31,4 +31,4 @@ function SeconPaperQuestion() {
     );
 }
 
-export default SeconPaperQuestion;
+export default SecondPaperQuestion;

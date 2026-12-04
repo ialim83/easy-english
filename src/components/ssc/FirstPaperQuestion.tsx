@@ -4,7 +4,7 @@ import "pdfjs-dist/build/pdf.worker.entry";
 
 export default function FirstPaperQuestion() {
   return (
-    <div className="h-full w-full md:w-[85%] mx-auto">
+    <div className="h-full w-full lg:w-[85%] mx-auto">
       <div className="py-20">
         <h1 className="text-center">SSC Board Question</h1>
       </div>
@@ -14,12 +14,12 @@ export default function FirstPaperQuestion() {
           <Worker
             workerUrl={`https://unpkg.com/pdfjs-dist@2.9.359/build/pdf.worker.min.js`}
           >
-            <Viewer fileUrl="/25SSCEnglishBoardQuestions-2nd-Papers.pdf" />
+            <Viewer fileUrl="/SSCEnglishFirstQuestions.pdf" />
           </Worker>
         </div>
         <div className="text-center py-4">
           <a
-            href="/25SSCEnglishBoardQuestions-2nd-Papers.pdf"
+            href="/SSCEnglishFirstQuestions.pdf"
             download
             className="bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded"
           >
